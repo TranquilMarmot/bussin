@@ -1,0 +1,67 @@
+{
+  "name": "bussin",
+  "author": "TranquilMarmot",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "devDependencies": {
+    "prettier": "3.10.3",
+    "typescript": "6.0.3"
+  },
+  "pebble": {
+    "displayName": "bussin",
+    "uuid": "983d4f82-b6f5-412f-b191-c71f5005b747",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "capabilities": [
+      "location"
+    ],
+    "usesPermissions": [
+      "Location",
+      {
+        "name": "Internet",
+        "parameters": {
+          "domains": [
+            "api.pugetsound.onebusaway.org"
+          ]
+        }
+      }
+    ],
+    "messageKeys": [
+      "Command",
+      "StopIndex",
+      "MessageType",
+      "Index",
+      "Count",
+      "Title",
+      "Subtitle",
+      "Info",
+      "Route",
+      "RouteColor",
+      "RouteTextColor",
+      "ArrivalCount",
+      "Time[3]",
+      "Scheduled[3]",
+      "Predicted[3]"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "MENU_ICON",
+          "file": "images/icon.png",
+          "menuIcon": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "es5",
+    "ignoreDeprecations": "6.0",
+    "module": "commonjs",
+    "esModuleInterop": false,
+    "lib": ["es5", "dom"],
+    "types": [],
+    "strict": true,
+    "noEmitOnError": true,
+    "rootDir": ".",
+    "outDir": "../../build/pkjs-ts",
+  },
+  "include": ["*.ts"],
+}

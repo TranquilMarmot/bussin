@@ -1,0 +1,6 @@
+.env
+src/pkjs/env.ts
+build/
+.lock-waf*
+node_modules/
+/screenshot*.png

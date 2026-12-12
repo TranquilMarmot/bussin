@@ -1,0 +1,36 @@
+[tools]
+python = "3.13.18"
+uv = "0.11.8"
+node = { version = "26.15.0", postinstall = { run = 'cd "$MISE_PROJECT_ROOT" && npm install', when = "always" } }
+"pipx:pebble-tool" = { version = "5.5.0", postinstall = { run = "pebble sdk install 4.44 || true", when = "always" } }
+"pipx:clang-format" = "23.1.8"
+
+[env]
+_.file = ".env"
+_.path = ["{{config_root}}/node_modules/.bin"]
+PYTHONWARNINGS = "ignore::SyntaxWarning"
+
+[tasks.time2]
+description = "Run the app on the Pebble Time 2 emulator (emery)"
+run = [
+    "pebble build",
+    "pebble emu-set-location --emulator emery 47.611676 -122.336465",
+    "pebble install --emulator emery",
+]
+
+[tasks.round2]
+description = "Run the app on the Pebble Round 2 emulator (gabbro)"
+run = [
+    "pebble build",
+    "pebble emu-set-location --emulator gabbro 47.611676 -122.336465",
+    "pebble install --emulator gabbro",
+]
+
+
+[tasks.format]
+description = "Format TypeScript and C, then typecheck TypeScript"
+run = [
+    "prettier --write src/pkjs",
+    "clang-format -i src/c/*.c src/c/*.h",
+    "tsc -p src/pkjs --noEmit",
+]
