@@ -11,7 +11,7 @@
     "typescript": "6.0.3"
   },
   "pebble": {
-    "displayName": "bussin",
+    "displayName": "Bussin",
     "uuid": "983d4f82-b6f5-412f-b191-c71f5005b747",
     "sdkVersion": "3",
     "enableMultiJS": true,
