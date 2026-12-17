@@ -10,6 +10,8 @@ static void prv_init(void) {
       .arrivals_changed = arrivals_window_reload,
   });
 
+  app_touch_navigation_enable(true);
+
   stops_window_push();
 }
 
