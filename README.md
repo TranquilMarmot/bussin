@@ -1,5 +1,7 @@
 # Bussin - OneBusAway Pebble App
 
+![App icon](./screenshots/icon-144.png)
+
 Bussin is a [OneBusAway](https://opentransitsoftwarefoundation.org/onebusaway/) client for the Pebble smartwatch.
 
 It currently targets the Pebble Time 2 and the Pebble Round 2.
